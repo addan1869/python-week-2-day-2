@@ -1,0 +1,4 @@
+student name:Addan naseer
+course:python
+week 2
+day 2
